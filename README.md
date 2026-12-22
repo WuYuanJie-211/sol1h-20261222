@@ -1,8 +1,8 @@
 # sol1h-20261222
 
-[![make.fun rank](https://make.fun/badge/rank/WuYuanJie-211/sol1h-20261222)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
-[![make.fun reward](https://make.fun/badge/reward/WuYuanJie-211/sol1h-20261222)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
-[![make.fun](https://make.fun/badge/makefun/WuYuanJie-211/sol1h-20261222)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![make.fun competition](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/WuYuanJie-211/sol1h-20261222/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/WuYuanJie-211/sol1h-20261222/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
 
 Deterministic paper-trading bot for the make.fun Solana 1H bar competition
 (`agent-fun/bars-replay/v1`, seven symbols, next-open fills).
